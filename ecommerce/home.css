@@ -1,0 +1,126 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #f5ecec;
+}
+nav{
+    width: 100%;
+    background-color: black;
+    display: flex;
+    color: #ffffff;
+    height: 80px;
+    align-items: center;
+    justify-content: space-evenly;
+   
+}
+a{
+     text-decoration: none;
+     color: white;
+   
+     
+}
+a:hover{
+      text-decoration-line: underline ;
+      
+}
+
+#shop{
+    color: white;
+}
+#search{
+    display: flex;
+    width: 220px;
+    height: 30px;
+    background-color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+img{
+    height: 195px;
+    width: 245px;
+    background: linear-gradient(180deg, rgb(99, 81, 81), rgb(192, 190, 190));
+}
+#logo{
+    color: black;
+}
+input{
+    border: none;
+}
+
+input:focus{
+    outline: none;
+}
+#containerbox{
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+  
+}
+ 
+#container{
+    height: 300px;
+    width: 245px;
+    background-color:white;
+      margin: 10px;
+      box-shadow: 0px 5px 4px 1px black;
+      text-align: center;
+    
+}
+h5{
+    margin-top: 5px;
+    justify-content: center;
+    display: flex;
+}
+h4{
+    justify-content: center;
+    display: flex;
+    margin-top: 10px;
+}
+#h4{
+    margin-left: -80px;
+    margin-top: 14px;
+
+}
+#view{
+    background-color: rgb(51, 64, 240);
+    height:25px;
+    width: 75px;
+    margin-left: 155px;
+    margin-top: -20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border-radius: 5px;
+    color: white;
+    border: none;
+   
+}
+
+#view:hover{
+    background-color: green;
+}
+
+#container:hover{
+    transform: translateY(-5px);
+}
+
+#image{
+     height: 195px;
+    width: 245px;
+    background-color: rebeccapurple;
+   overflow: hidden;
+    
+}
+
+img:hover{
+    scale: 1.1;
+    transition-duration: 2s;
+}
+#star{
+color: yellow;
+-webkit-text-stroke: 1.5px black;
+}

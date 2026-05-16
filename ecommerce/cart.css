@@ -1,0 +1,48 @@
+#maincontainer{
+    width: 700px;
+    height: auto;
+    display: flex;
+    box-shadow: 0px 4px 5px 1px black;
+    margin: 10px;
+    margin-left: 100px;
+        background:linear-gradient(300deg, rgb(255, 209, 212) ,rgb(193, 243, 204),rgb(247, 184, 213))
+
+    
+
+}
+#container1{
+    height: 270px;
+    width: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#container2{
+    width: 480px;
+    height: 270px;
+    flex-direction: column;
+    line-height: 10px;
+}
+img{
+    height: 200px;
+    width: 200px;
+    
+}
+#btn{
+    margin-top: -150px;
+     margin-left: 370px;
+ 
+}
+button{
+    background-color: red;
+    border: none;
+    height: 35px;
+    width: 100px;
+    color: white;
+}
+button:hover{
+    background-color: darkred;
+}
+#totalbill{
+    margin-left: 350px;
+}
